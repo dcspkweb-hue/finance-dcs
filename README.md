@@ -1,5 +1,7 @@
 # Dubai Mutual Funds CRM: Gmail-only AI investor desk (demo)
 
+> **Notice:** This repository and all of its contents are **private property**. Unauthorized copying, distribution, or use is strictly prohibited.
+
 This demo CRM is for a fund manager in Dubai. It offers **mutual funds only**, and **all written communication happens by Gmail**: no WhatsApp, no social media. A **Google Meet** meeting (with a Google Calendar invite) is booked only when the client asks for one. Every lead and email is also logged to **Google Sheets**.
 
 ```
